@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 忽略所有数据和大型模型权重文件
+data/
+*.csv
+*.parquet
+*.pkl
+*.pt
+*.pth
+*.h5
